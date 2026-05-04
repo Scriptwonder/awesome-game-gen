@@ -1,4 +1,5 @@
-# Awesome Game Generation & Evaluation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Game Generation & Evaluation 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated reading list of papers tracking the frontier of LLM/agent-driven **game generation** and **game-agent evaluation** — engine-native (Unity / Godot / Unreal), web/GUI, world-models, and benchmarks.
 
